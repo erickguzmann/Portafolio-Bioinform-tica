@@ -1,0 +1,15 @@
+# Windows / macOS system files
+desktop.ini
+Desktop.ini
+Thumbs.db
+.DS_Store
+
+# R / RStudio temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python / Jupyter temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
